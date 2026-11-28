@@ -1633,7 +1633,6 @@ body:not(.dark) .stack-card {
 
 @media (max-width: 600px) {
 
-    /* NAVBAR */
     .navbar {
         padding: 13px 18px;
         display: flex;
@@ -1788,8 +1787,6 @@ body:not(.dark) .stack-card {
         line-height: 1.8;
     }
 
-
-    /* SOBRE */
     .about-grid {
         gap: 35px;
         margin-top: 35px;
